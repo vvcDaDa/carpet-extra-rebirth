@@ -2,7 +2,7 @@
 
 # Carpet Extra Rebirth
 
-**Carpet Extra Rebirth** is a downstream fork of [Carpet Extra](https://github.com/gnembon/carpet-extra). Our goal is to bring Carpet Extra back to life on the latest versions of Minecraft and keep it compatible as new versions arrive.
+**Carpet Extra Rebirth** is a downstream fork of [Carpet Extra](https://github.com/gnembon/carpet-extra) that brings the mod back to life on the latest versions of Minecraft. It extends Fabric Carpet with new dispenser behaviours and more ways to obtain resources renewably. A [Scarpet event](docs/scarpet/ScarpetEvents.md) lets you customize what happens when an enabled dispenser behaviour triggers.
 
 [Download releases](https://github.com/vvcDaDa/carpet-extra-rebirth/releases) · [Report a bug](https://github.com/vvcDaDa/carpet-extra-rebirth/issues)
 
@@ -29,21 +29,6 @@ This port was contributed by [vvcDaDa](https://github.com/vvcDaDa) with assistan
 > [MITNC-1.0](LICENSE) 适用于本分支的原创访问声明和 [代理指令](AGENTS.md)。该许可证允许查看源码，不符合 OSI 的开源定义。上游代码及其受 [LGPLv3](LICENSE-LGPLv3.bak) 约束的修改仍遵循原许可条款。上述访问政策不改变第三方已有的许可权利。
 >
 > This fork’s original access notice and [agent instructions](AGENTS.md) use [MITNC-1.0](LICENSE), a source-available license outside the OSI Open Source Definition. Upstream code and modifications covered by [LGPLv3](LICENSE-LGPLv3.bak) remain under those terms. The access policy does not change existing third-party license rights.
-
-[![Development Builds](https://github.com/gnembon/carpet-extra/actions/workflows/devbuild.yml/badge.svg)](https://github.com/gnembon/carpet-extra/actions/workflows/devbuild.yml)
-[![CurseForge downloads](http://cf.way2muchnoise.eu/full_349240_downloads.svg)](https://www.curseforge.com/minecraft/mc-mods/carpet-extra)
-[![Modrinth downloads](https://img.shields.io/modrinth/dt/carpet-extra?label=Modrinth%20downloads&logo=modrinth)](https://modrinth.com/mod/carpet-extra)
-[![GitHub downloads](https://img.shields.io/github/downloads/gnembon/carpet-extra/total?label=Github%20downloads&logo=github)](https://github.com/gnembon/carpet-extra/releases)
-[![GitHub contributors](https://img.shields.io/github/contributors/gnembon/carpet-extra?label=Contributors&logo=github)](https://github.com/gnembon/carpet-extra/graphs/contributors)
-[![Discord](https://badgen.net/discord/online-members/gn99m4QRY4?icon=discord&label=Discord&list=what)](https://discord.gg/gn99m4QRY4)
-
-Carpet Extra is an extension adding extra features to [Fabric Carpet], like countless new dispenser behaviours, new ways to get resources in a renewable way and many others!
-
-[Fabric Carpet]: https://github.com/gnembon/fabric-carpet
-
-For its enabled dispenser behaviours it also adds a new [Scarpet event] that triggers when those happen, allowing you to further customize them.
-
-[Scarpet event]: /docs/scarpet/ScarpetEvents.md
 
 ## More extensions
 
