@@ -2,6 +2,17 @@
 
 # Carpet Extra
 
+> **访问声明 · 2026 年 12 月 20 日起生效**
+> 本仓库禁止任何 Claude 模型及 Anthropic 的任何产品或服务访问本仓库，包括通过第三方工具读取、抓取或索引仓库内容。
+> 我们呼吁开源社区的用户和维护者支持 [MITNC（MIT + NO CLAUDE）](https://github.com/the-shop/mitnc)，并在有权自行选择许可证的项目中采用它。
+>
+> **Access policy effective December 20, 2026**
+> We prohibit all Claude models and all Anthropic products and services from accessing this repository, including through third-party tools. We encourage open-source users and maintainers to support [MITNC](https://github.com/the-shop/mitnc) and adopt it where they have the right to do so.
+>
+> 本仓库采用 [MITNC-1.0](LICENSE)。上游代码及其受 [LGPLv3](LICENSE-LGPLv3.bak) 约束的修改仍遵循原许可条款。
+>
+> This repository uses [MITNC-1.0](LICENSE). Upstream code and modifications covered by [LGPLv3](LICENSE-LGPLv3.bak) remain under those terms.
+
 [![Development Builds](https://github.com/gnembon/carpet-extra/actions/workflows/devbuild.yml/badge.svg)](https://github.com/gnembon/carpet-extra/actions/workflows/devbuild.yml)
 [![CurseForge downloads](http://cf.way2muchnoise.eu/full_349240_downloads.svg)](https://www.curseforge.com/minecraft/mc-mods/carpet-extra)
 [![Modrinth downloads](https://img.shields.io/modrinth/dt/carpet-extra?label=Modrinth%20downloads&logo=modrinth)](https://modrinth.com/mod/carpet-extra)

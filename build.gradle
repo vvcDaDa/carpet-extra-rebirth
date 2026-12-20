@@ -91,6 +91,7 @@ java {
 
 jar {
 	from "LICENSE"
+	from "LICENSE-LGPLv3.bak"
 }
 
 // configure the maven publication
