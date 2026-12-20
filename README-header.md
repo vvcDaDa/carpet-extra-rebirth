@@ -1,6 +1,12 @@
 <img src="./src/main/resources/assets/carpet-extra/icon.png" align="right" width="128px"/>
 
-# Carpet Extra
+# Carpet Extra Rebirth
+
+**Carpet Extra Rebirth** is a downstream fork of [Carpet Extra](https://github.com/gnembon/carpet-extra). Our goal is to bring Carpet Extra back to life on the latest versions of Minecraft and keep it compatible as new versions arrive.
+
+[Download releases](https://github.com/vvcDaDa/carpet-extra-rebirth/releases) · [Report a bug](https://github.com/vvcDaDa/carpet-extra-rebirth/issues)
+
+This port was contributed by [vvcDaDa](https://github.com/vvcDaDa) with assistance from [Codex](https://github.com/codex).
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 

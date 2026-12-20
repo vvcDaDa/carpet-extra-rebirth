@@ -1,6 +1,12 @@
 <img src="./src/main/resources/assets/carpet-extra/icon.png" align="right" width="128px"/>
 
-# Carpet Extra
+# Carpet Extra Rebirth
+
+**Carpet Extra Rebirth** is a downstream fork of [Carpet Extra](https://github.com/gnembon/carpet-extra). Our goal is to bring Carpet Extra back to life on the latest versions of Minecraft and keep it compatible as new versions arrive.
+
+[Download releases](https://github.com/vvcDaDa/carpet-extra-rebirth/releases) · [Report a bug](https://github.com/vvcDaDa/carpet-extra-rebirth/issues)
+
+This port was contributed by [vvcDaDa](https://github.com/vvcDaDa) with assistance from [Codex](https://github.com/codex).
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
@@ -48,16 +54,6 @@ If you're looking for Carpet autocrafting table, it has been moved to a standalo
 There are also lots of other carpet extensions out there, adding countless new rules and functionality! You can find a list of them [in the Carpet wiki][extension list].
 
 [extension list]: https://github.com/gnembon/fabric-carpet/wiki/List-of-Carpet-extensions
-
-## Updated to the NEWEST VERSION
-
-Download the 26.4 JAR from [the 26.4 release](https://github.com/vvcDaDa/carpet-extra/releases/tag/v26.4).
-
-PS: Since this mod is usually not updated in a timely manner and may even miss some versions, this repository is dedicated to addressing the mod’s version update issues and will be maintained by [Codex](https://github.com/codex) and on a long-term basis.
-
-If you encounter bugs, you can also submit issues to this repository. I’ll try to fix them within my ability or just throw them to Codex to fix :)
-
-This port was contributed by [vvcDaDa](https://github.com/vvcDaDa) with assistance from [Codex](https://github.com/codex).
 
 # Carpet Extra Features
 # Carpet Mod Settings
