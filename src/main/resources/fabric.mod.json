@@ -4,6 +4,7 @@
   "version": "${version}",
 
   "name": "Carpet Extra",
+  "license": "LGPL-3.0-only",
   "description": "Additional, less vanilla additions to the carpet mod",
   "authors": [
     "gnembon, DeadlyMC, ImUrX, 2No2Name, ..."
@@ -33,6 +34,7 @@
     "java": ">=25"
   },
   "custom": {
+    "carpet-extra:access-policy-license": "LicenseRef-MITNC-1.0",
     "modmenu": {
       "parent": "carpet"
     }
