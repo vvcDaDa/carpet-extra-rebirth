@@ -6,9 +6,7 @@
 
 [Download releases](https://github.com/vvcDaDa/carpet-extra-rebirth/releases) · [Report a bug](https://github.com/vvcDaDa/carpet-extra-rebirth/issues)
 
-This port was contributed by [vvcDaDa](https://github.com/vvcDaDa) with assistance from [Codex](https://github.com/codex).
-
-Licensed under the [GNU Lesser General Public License v3.0](LICENSE).
+PS: This port was contributed by [vvcDaDa](https://github.com/vvcDaDa) with assistance from [Codex](https://github.com/codex).
 
 ## More extensions
 
