@@ -34,7 +34,6 @@
     "java": ">=25"
   },
   "custom": {
-    "carpet-extra:access-policy-license": "LicenseRef-MITNC-1.0",
     "modmenu": {
       "parent": "carpet"
     }
