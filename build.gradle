@@ -4,8 +4,13 @@ plugins {
 }
 
 repositories {
-	maven {
-		url = 'https://masa.dy.fi/maven'
+	exclusiveContent {
+		forRepository {
+			maven { url = 'https://api.modrinth.com/maven' }
+		}
+		filter {
+			includeModule 'maven.modrinth', 'carpet'
+		}
 	}
 	// For deobf yarn, until I've had time to review PRs in old mappings (to not break them)
 	exclusiveContent {
@@ -16,7 +21,6 @@ repositories {
 			includeGroup "org.relativitymc"
 		}
 	}
-	maven { url = 'https://jitpack.io' }
 }
 
 base {
@@ -46,7 +50,7 @@ dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	mappings "org.relativitymc:modern-yarn:${project.modern_yarn_version}:v2"
 	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
-	modImplementation "com.github.gnembon:fabric-carpet:${project.carpet_core_version}"
+	modImplementation "maven.modrinth:carpet:${project.carpet_core_version}"
 
 	// for gametests
 	modGametestImplementation fabricApi.module("fabric-resource-loader-v1", project.fabric_api_version)

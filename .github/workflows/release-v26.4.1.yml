@@ -1,10 +1,12 @@
-name: Build and release Carpet Extra 26.4
+name: Build and release Carpet Extra 26.4.1
 
 on:
   workflow_dispatch:
+  push:
+    tags: ['v26.4.1']
 
 concurrency:
-  group: carpet-extra-release-v26.4
+  group: carpet-extra-release-v26.4.1
   cancel-in-progress: false
 
 jobs:
@@ -24,20 +26,20 @@ jobs:
       - name: Build and run game tests
         run: |
           chmod +x gradlew
-          ./gradlew build runGametest --no-daemon
+          ./gradlew build runGameTest --no-daemon
       - name: Check release artifact
-        run: test -f build/libs/carpet-extra-26.4.jar
+        run: test -f build/libs/carpet-extra-26.4.1.jar
       - name: Save release artifact
         uses: actions/upload-artifact@v7
         with:
-          name: carpet-extra-26.4
-          path: build/libs/carpet-extra-26.4.jar
+          name: carpet-extra-26.4.1
+          path: build/libs/carpet-extra-26.4.1.jar
           if-no-files-found: error
       - name: Publish GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v26.4 build/libs/carpet-extra-26.4.jar \
+          gh release create v26.4.1 build/libs/carpet-extra-26.4.1.jar \
             --target "$GITHUB_SHA" \
-            --title "Carpet Extra 26.4 for Minecraft 26.4" \
-            --notes "Updated for Minecraft 26.4. Requires Fabric Loader 0.20.1, Fabric Carpet 26.4, and Java 25. The 26.4 port migrates custom dispenser behaviors to the new data-driven dispenser behavior API and updates other changed game APIs."
+            --title "Carpet Extra 26.4.1 for Minecraft 26.4.1" \
+            --notes "Updated for Minecraft 26.4.1 and Fabric Carpet 26.4.1. Requires Fabric Loader 0.20.1 or later and Java 25. Game tests use Fabric API 0.170.1+26.4.1."
