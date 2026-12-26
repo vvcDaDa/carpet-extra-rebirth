@@ -3,6 +3,12 @@
 
     "definitions": [
         {
+            "type": "minecraft:game_rules",
+            "rules": {
+                "minecraft:random_tick_speed": 0
+            }
+        },
+        {
             "type": "carpet:rule",
 			"key": "dispensersFillMinecarts",
 			"value": "true"
