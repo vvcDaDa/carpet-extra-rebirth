@@ -8,8 +8,6 @@
 
 This port was contributed by [vvcDaDa](https://github.com/vvcDaDa) with assistance from [Codex](https://github.com/codex).
 
-Licensed under the [GNU Lesser General Public License v3.0](LICENSE).
-
 ## More extensions
 
 If you're looking for Carpet autocrafting table, it has been moved to a standalone extension you can find on [its repository on Github][Autocraftingtable repo].
